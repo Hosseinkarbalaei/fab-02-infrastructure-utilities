@@ -1,0 +1,36 @@
+{
+  "period_max_error": 5.218048215738236e-15,
+  "synthetic_points": 10001,
+  "published_data_table2": [
+    [
+      -10.35,
+      -10.256
+    ],
+    [
+      14.57,
+      14.818
+    ],
+    [
+      8.816,
+      9.003
+    ],
+    [
+      14.652,
+      14.81
+    ]
+  ],
+  "calculated_absolute_deviations_um": [
+    0.09399999999999942,
+    0.24799999999999933,
+    0.1869999999999994,
+    0.15800000000000125
+  ],
+  "calculated_relative_deviations_pct": [
+    0.916536661466453,
+    1.6736401673640122,
+    2.077085415972447,
+    1.0668467251856937
+  ],
+  "reported_max_relative_pct": 2.07,
+  "note": "Published rounded percentage retained; recomputed from displayed values differs in last decimal."
+}

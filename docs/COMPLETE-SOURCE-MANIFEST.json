@@ -1,0 +1,382 @@
+{
+  "entrypoint": "index.html",
+  "edition": "public",
+  "files": {
+    "LICENSE-SCOPE.md": {
+      "sha256": "079e97c4c3efc3c7489f4a0566b0f924af017907fa9741ac64e6c2daa550fa8c",
+      "bytes": 630
+    },
+    "index.html": {
+      "sha256": "cf3f5fcd0e81126afddf21f22c1a8c5b1276aa57c8ad8bb465d4e8a718b13791",
+      "bytes": 14602026
+    },
+    "build.py": {
+      "sha256": "2ef411828bdbf61d59e81d928de097836828214ee4f6d83941c0fc6094d4d7ed",
+      "bytes": 1954
+    },
+    "README.md": {
+      "sha256": "13fdd25209e56539946f75daf3994b74d1f7def7c9ebc6d064f5f839e99e0f2c",
+      "bytes": 2518
+    },
+    "package_public.py": {
+      "sha256": "23b21777c4925371237bdc35c56a223556c76e8fdc52d2c9142455b79db3e300",
+      "bytes": 1679
+    },
+    "LICENSE": {
+      "sha256": "5278b11de84eb201c12120a4eaad8dcb6fb8f536c44bdba28e90215c07107d49",
+      "bytes": 1098
+    },
+    "CHANGELOG.md": {
+      "sha256": "7b4484a590d1d3a3402cf2f222f835be5765a09ca78b7fdce11ce92d7a8665af",
+      "bytes": 273
+    },
+    "package.json": {
+      "sha256": "1239d4d885dcad42201a27ed9324f8f0f760b78700d8db9ced39a511cffe7eae",
+      "bytes": 18
+    },
+    "SECURITY.md": {
+      "sha256": "9b452fe8df483159127dc92e27b2b6c5d91f4c2ca3f3828a9ab89527909b0eb4",
+      "bytes": 375
+    },
+    ".gitignore": {
+      "sha256": "9e54d273b3edcd782f70ce388271ae433c13e3696d89bff9704f75ec597d405d",
+      "bytes": 184
+    },
+    "Fab-Start-02-Speaker-Script.pdf": {
+      "sha256": "3349012b2854f8775e903ff9d620d26c7ba514d07fc42653f662755442cf54df",
+      "bytes": 736273
+    },
+    "AGENTS.md": {
+      "sha256": "527d1c9be069769eeb5d7ef3c9674bef0f2f9372ac6ff18eda404819da805e0e",
+      "bytes": 474
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "dc169b77219e8c4ee1d51e68669f43576e8b1142ae0da2ed4479af1b7b30df94",
+      "bytes": 411
+    },
+    "README.fa.md": {
+      "sha256": "be017b72ce9845e8970d071dd8429360e39567b7431d3531de53d270711b7365",
+      "bytes": 1947
+    },
+    "deps/stress-final.mjs": {
+      "sha256": "3be859d4193706af99859cc352c4c6df79bfbcb78b7cb3825b9b844b7b73447d",
+      "bytes": 2599
+    },
+    "deps/qa.mjs": {
+      "sha256": "a8569c6c4984f801bef96231020e5810b3f3bc385442b403397d47c81a82a20b",
+      "bytes": 2879
+    },
+    "deps/release-entry-qa.mjs": {
+      "sha256": "f03c7eff85c05bd556d8324c6fd2598efdd777d2d537156583bcf83f3f2c8c70",
+      "bytes": 3288
+    },
+    "deps/frustum.mjs": {
+      "sha256": "7abafe403df9d4087fc96e38e03373897678753be0beb7799852b95f0c3a3592",
+      "bytes": 2410
+    },
+    "deps/package.json": {
+      "sha256": "2bd21668e535df77f8717aa8686c75be0e0e55b729485edd3842053660334ef8",
+      "bytes": 482
+    },
+    "deps/speaker-pdf.mjs": {
+      "sha256": "34fa75ccee0a12321b3136d31dcf0c55098f1351009b6efc927aed9f7cff51f2",
+      "bytes": 6851
+    },
+    "deps/review-motion.mjs": {
+      "sha256": "9cbabd262d0b30fd854703ccd6b0c63736b160cd48202cb2e805f1e9df64c6ce",
+      "bytes": 4835
+    },
+    "deps/review-plot-motion.mjs": {
+      "sha256": "3851856a932183225d7298e3db857320d668f49de139849a04a4170e9fe7f5d7",
+      "bytes": 5239
+    },
+    "deps/package-lock.json": {
+      "sha256": "36a697e639ced8fa2ce0f5d37f41d59f0e9cfe4103464d6e755d6bfe556a8b78",
+      "bytes": 16491
+    },
+    "deps/interactions.mjs": {
+      "sha256": "2b290fedc3f9e257e76247cc5fa20380b981603fa72ebf50ba73439b018e14b5",
+      "bytes": 7327
+    },
+    "deps/review-accessibility.mjs": {
+      "sha256": "c7a00c64c27a2c0a6fb5255fbe9579452fd53c67a66234680d8875f516c76844",
+      "bytes": 5675
+    },
+    "deps/critical-audit.mjs": {
+      "sha256": "e02834c3a96deafb42baaffab18217f45674dbbd78787860d06959a59f328663",
+      "bytes": 4111
+    },
+    "docs/QA.md": {
+      "sha256": "6123e077e9e05c9d7117e57b8b0da28ee89b80f550dbe5655caf490e896c5ca1",
+      "bytes": 877
+    },
+    "docs/ARCHITECTURE.md": {
+      "sha256": "e5dc4abc8af6c37db4fd3ee5f05bc24781eacb0224910635fed5ff703fa508ac",
+      "bytes": 781
+    },
+    "docs/ROADMAP.md": {
+      "sha256": "df6b28f97711b1bb404b20f83caadd390282a745f11f9575a5aa35f809d8e6dd",
+      "bytes": 285
+    },
+    "docs/RELEASE-NOTES.md": {
+      "sha256": "59a22b25b48dc56ca041e70d9aa053e50436a01970ea47c76b531e3d39f53ec8",
+      "bytes": 657
+    },
+    "docs/build-asset-order.json": {
+      "sha256": "de94c11a8f20bbefc88532557c136f785c88966e160a4d612bc6d6eb07927eaf",
+      "bytes": 706
+    },
+    "docs/PROJECT_STATUS.md": {
+      "sha256": "fac8c598d80e0255ad326262a82fee937473edfb48224f931cc73be1ce44a34e",
+      "bytes": 491
+    },
+    "docs/metrology-literature.json": {
+      "sha256": "e66fa47f651ab5ffdf5ee32d30b3c8d06386bff6593a55745c1a66f7076f1dc4",
+      "bytes": 2030
+    },
+    "docs/ASSET-LICENSES.md": {
+      "sha256": "9865c7f430118b2867baa14355db014ff1a1a196e6f12de1f51de237ca72cab4",
+      "bytes": 1866
+    },
+    "src/lesson.js": {
+      "sha256": "c8addbb53e462b2cc2a1d6862f3fccee4bf8fb3b2e9300199862e6aceefb25e1",
+      "bytes": 78965
+    },
+    "src/models.mjs": {
+      "sha256": "671b90c4abf7b2fca285a91006f7bf6843ec836eab7c87b768dbe978c94d2f06",
+      "bytes": 5717
+    },
+    "src/sources.js": {
+      "sha256": "502f084674769f41f66f26178ba2cb510c62261256e4966c54bd0ae59e9b5ddf",
+      "bytes": 12955
+    },
+    "src/scenes.js": {
+      "sha256": "1bb0e816e3e6c7d67cb13aa2f2002019f5475641d7bea9a46da5c53c679fec3d",
+      "bytes": 65799
+    },
+    "src/graphics.js": {
+      "sha256": "34101ff7af92320f09133f4228da5db77121a92b551f5ada258255ebeb13ab47",
+      "bytes": 50854
+    },
+    "src/motion.js": {
+      "sha256": "e999f20b66c9ceec4748e6b59360e7dc4988f099fbffa2d6af5eca112dde8845",
+      "bytes": 5566
+    },
+    "src/app.js": {
+      "sha256": "3192e37c0f6651f3ed7f47a42389510639f75f9837fd2b2a191de15ef272780c",
+      "bytes": 19977
+    },
+    "src/style.css": {
+      "sha256": "153c3ac52778049b4920f53ad8bdbcaa46dc74b2c4041960a6d627599d581d8b",
+      "bytes": 27427
+    },
+    "src/shell.html": {
+      "sha256": "b9e5b29adfaa8c0465d4a0f984e75e57a31f522fb7d026e0695a78d5ad9101e4",
+      "bytes": 750
+    },
+    "cpp-verify/wafer_reference.cpp": {
+      "sha256": "9b9d6fe47677fde947436a3ffcfd4d4c20cb53543307e9c992d68e2f6d39cf3e",
+      "bytes": 1075
+    },
+    "python/reference-model-audit.py": {
+      "sha256": "ddf714cc599286346231abc49ba4d253c4bb9d8f126f98c3f9244d65d20eafa0",
+      "bytes": 5986
+    },
+    "python/wafer-finishing-film.py": {
+      "sha256": "30962db8bf6246802e9ba8ad39860b04f0cbb673fc8b8c5e1d92a3d2040ff14f",
+      "bytes": 14263
+    },
+    "python/reference-model-audit.json": {
+      "sha256": "ed30559364a82d1741ca35e68e62cfdcd7a244934a1d897c211a2e233f6e0f7c",
+      "bytes": 1342
+    },
+    "python/review_added_models.py": {
+      "sha256": "883537590136aa2814b93f857a7102e76a78e3aca4ca44771d8193501c9ad0d1",
+      "bytes": 1238
+    },
+    "motion/cz3d.js": {
+      "sha256": "e2b65418535b1cc3237e3b4baae0016ce02a11073f87f94387b14ec8ab1ba20b",
+      "bytes": 16048
+    },
+    "motion/verification.json": {
+      "sha256": "c6a755d0729b14e9cb18d728344540663848c8be4b289a543d0e6634ff6449a4",
+      "bytes": 697
+    },
+    "motion/render_cz.mjs": {
+      "sha256": "adbaee1873caf3664b47c1667cbf8e3d00ec8a0838993100450516e132d98670",
+      "bytes": 6234
+    },
+    "motion/interferometry-motion.py": {
+      "sha256": "668a18a56c4390629aa96fd80c7181b104ece61f35c3dbd9c1ea8b2e1d071882",
+      "bytes": 14740
+    },
+    "tests/public-entry.json": {
+      "sha256": "66538d01992a01ed8f39f16087d20bf16ae95473027e18875e5b7a31964e23a3",
+      "bytes": 9326
+    },
+    "tests/models.mjs": {
+      "sha256": "50e21901d2db07a57c39ea82f993ce5c20757baa5488327cd08fc4a1d984369a",
+      "bytes": 3229
+    },
+    "assets/metrology.jpg": {
+      "sha256": "a432f6cab72f39724aef4fac1349347935dca8916b20578dade1b63f3bb54a73",
+      "bytes": 281520
+    },
+    "assets/kilby-replica.jpg": {
+      "sha256": "1e526b01fbd590372f55a64ae5529265e750d2fcd0f3db49ddbc72d3c0d7cde1",
+      "bytes": 269248
+    },
+    "assets/wafer-finish-film-poster.jpg": {
+      "sha256": "6339139f1651ea3d9344166218bc5c154b9eb380d47d4064c6e4eec713c86b6e",
+      "bytes": 129354
+    },
+    "assets/nist-inspection.jpg": {
+      "sha256": "2935447cc096a91879ab1e76b268658b239633e1a88339cb47365e679ae48e4a",
+      "bytes": 138176
+    },
+    "assets/triode-cutaway.jpg": {
+      "sha256": "6a6d2e52b868988e86b373de5a957e68e44833b2669ff2b2a77ef81dab1b9174",
+      "bytes": 45330
+    },
+    "assets/cover.jpg": {
+      "sha256": "a9909cb7940f58433b9f36a5493f7e22ca56dd7b2b69d09fdd75d16c6fde7ec5",
+      "bytes": 274962
+    },
+    "assets/real-wafer.jpg": {
+      "sha256": "7977d487add6f5df4b15ab36ff64afaa6a2672d713c771cfc5fc313c07cca167",
+      "bytes": 457365
+    },
+    "assets/wafer-finish-film.webm": {
+      "sha256": "80a37d3f202ca642430cc778bbc7ceff6f3a34f8c054f699ba3acb9fe64677ee",
+      "bytes": 1256759
+    },
+    "assets/ye-photonics-2025-fig4.png": {
+      "sha256": "1d5517a4a1fbfc57e8ea1e1bc390c03f3b91d3184059b03d4ccfafed9e66c1f1",
+      "bytes": 436052
+    },
+    "assets/README.md": {
+      "sha256": "b9feecfdb081867999d37e65c262d4a69649074d49789a493196f62d3258a544",
+      "bytes": 252
+    },
+    "assets/nist-ir-thickness.jpg": {
+      "sha256": "d0914be018c2408e42b0dddcd22418a55813ceb3b75b89c101c5a3a8ecb50100",
+      "bytes": 231667
+    },
+    "assets/cz-growth-poster.jpg": {
+      "sha256": "f80157deca82cd0f913c8a2e1916a01f5256c08759a8b33cbeef47af7d2888be",
+      "bytes": 103232
+    },
+    "assets/metrology-motion.webm": {
+      "sha256": "cb13af326abf142568e4a799664c0061f03921d176567a1dabdb666f793c5e2a",
+      "bytes": 1489905
+    },
+    "assets/growth.jpg": {
+      "sha256": "236388bbea9e8a363ccadc782550063cd1e3553ad8cb819fd5c03e75ff280f7a",
+      "bytes": 304950
+    },
+    "assets/cz-growth-motion.webm": {
+      "sha256": "1dbb38fbc34daebb7ba5e57b2049e198aac8f890d6341d47ff02c32456208184",
+      "bytes": 2436624
+    },
+    "assets/real-cz-crystal.jpg": {
+      "sha256": "3ae1c432c38ad702f9e27b152ae8923902a1bf86af113e92182dd369fe835879",
+      "bytes": 59750
+    },
+    "assets/real-boule.jpg": {
+      "sha256": "71f71481be26e471c5d8c930f2c61ea269a023eaf2f031c448bc6f9a073eb5b8",
+      "bytes": 481749
+    },
+    "assets/point-contact.jpg": {
+      "sha256": "061867c76d07ff502cff14d8c2b0beeaf4a7542cc663c1a03cb683e1de9aa6f3",
+      "bytes": 340561
+    },
+    "assets/atlas-bism-ornament.jpg": {
+      "sha256": "d4875a02cdab5113d92d1c9a8fb452f87c37d19c9f8e3cf04d284021c3c1d5e2",
+      "bytes": 345072
+    },
+    "assets/nist-16-dies.jpg": {
+      "sha256": "da5fc2f1c353c728ad73fd59e4adfe9989489f577d18d104d364d6e2d8e1ae36",
+      "bytes": 42276
+    },
+    "assets/eniac-1946.jpg": {
+      "sha256": "081907c9c516eb2b89aeafa54f6bfc211cd009e60087106eabb17ef8afe65f93",
+      "bytes": 436043
+    },
+    "assets/metrology-poster.jpg": {
+      "sha256": "4d5bf73f1043dfe857f90f6d674f3fe75f80a16ba7d19bc82f199939edb71046",
+      "bytes": 167808
+    },
+    "assets/bare-silicon-wafers.jpg": {
+      "sha256": "5231c6aff8b7ef9e75ff1d86dbc13ce84d7d91860f0b4e70cd88f6c4831568a8",
+      "bytes": 89044
+    },
+    "scripts/verify_release.py": {
+      "sha256": "acac71657d2966149d2c004388ec59a45826d437e680a0aa1784bc66d3588b21",
+      "bytes": 1302
+    },
+    "references/README.md": {
+      "sha256": "49369e3ff67ee3bae990db20d50ce6ca0b5d2c99e9fd6c80bd54a77a89031741",
+      "bytes": 301
+    },
+    "docs/media/cover.jpg": {
+      "sha256": "673dc6ff169796f7c66c1eba86838d346d0c8807666e61657bf482a2878c2496",
+      "bytes": 148567
+    },
+    "docs/media/waferfinish.jpg": {
+      "sha256": "f29ec555881d953edfe977b5e838e1538ffc8a33dcc508558eddfdbf8aa6d215",
+      "bytes": 155770
+    },
+    "docs/media/miller.jpg": {
+      "sha256": "1de83a334f04ff68b66afeabd080d0a70acf07180c9e7b416611647f861a6cbc",
+      "bytes": 123023
+    },
+    "docs/media/mission.jpg": {
+      "sha256": "7e8ef53f8aebc98fd6da21546a3b4e9a927a2ddf7f3fae1ece3bfe6731f1cfcc",
+      "bytes": 132903
+    },
+    "docs/media/researchqc.jpg": {
+      "sha256": "b55b56d41caefcf34cc99775c7e67d1464d3ddba78803ee3ce07f3bc4b109776",
+      "bytes": 138398
+    },
+    "docs/media/cz.jpg": {
+      "sha256": "805b0b1138aab4ffa68be21fa55d42ad1a64c2817361184a8d09e99dc7281185",
+      "bytes": 143670
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "78e7c27638780b4e0011e7be28f0541566aed481811b9e60f4c352b1dcde0097",
+      "bytes": 620
+    },
+    "assets/fonts/SansArabic-Regular.ttf": {
+      "sha256": "ff0eab22a00b9988123264192ebfbc48496c77f34a6948da7ed7caecad272a65",
+      "bytes": 244072
+    },
+    "assets/fonts/OFL-Vazirmatn.txt": {
+      "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
+      "bytes": 4391
+    },
+    "assets/fonts/BarlowCondensed-Bold.ttf": {
+      "sha256": "415b7b23a7f3718e8f4aff253f191f56210ec4f964160a3d0f54834c3ea6912c",
+      "bytes": 104316
+    },
+    "assets/fonts/OFL-BarlowCondensed.txt": {
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    "assets/fonts/Vazirmatn.ttf": {
+      "sha256": "696249a2c74b39ffdef55de4df2809c5b639d3ff80d618d8160a095d2fd49dca",
+      "bytes": 241328
+    },
+    "assets/fonts/SansArabic-Bold.ttf": {
+      "sha256": "ac7e7fba02c6c33fd1adfe97222c3fb126c28807de14411c2fcffded4449ccb6",
+      "bytes": 252940
+    },
+    "assets/fonts/NOTICE-Noto.txt": {
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208
+    },
+    "assets/documentary/manifest.json": {
+      "sha256": "683f04c21a6e01a466c3ef3063a1287dbbed2f656d633656ee8b599917525718",
+      "bytes": 6506
+    }
+  }
+}

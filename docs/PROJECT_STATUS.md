@@ -1,0 +1,2 @@
+# Project status
+Public release v0.1.0: independent educational edition derived from the accepted wafer engineering presentation. 58 slides, 66 references, 21 3D views, six virtual-lab stages, 9 dynamic parameter sweeps and three original silent films. The historic repository name is retained for continuity; the actual topic is microfabrication through crystal and wafer engineering, not infrastructure utilities. Private class original/history remains private. See release assets and QA.

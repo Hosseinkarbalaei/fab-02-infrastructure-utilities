@@ -1,0 +1,134 @@
+[
+  {
+    "file": "assets/bare-silicon-wafers.jpg",
+    "credit": "H.S. / Hebbe, 2007",
+    "source": "https://commons.wikimedia.org/wiki/File:Siliziumwafer.JPG",
+    "license": "Public domain (author dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Bare 300 and 150 mm wafers; not a quality specification",
+    "bytes": 89044,
+    "sha256": "5231c6aff8b7ef9e75ff1d86dbc13ce84d7d91860f0b4e70cd88f6c4831568a8"
+  },
+  {
+    "file": "assets/eniac-1946.jpg",
+    "credit": "Unidentified U.S. Army photographer, ARL Technical Library, 1946",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg",
+    "license": "PD-USGov-Army",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "2015 archive version, historical ENIAC photo",
+    "bytes": 436043,
+    "sha256": "081907c9c516eb2b89aeafa54f6bfc211cd009e60087106eabb17ef8afe65f93"
+  },
+  {
+    "file": "assets/kilby-replica.jpg",
+    "credit": "Florian Schäffer, 2015",
+    "source": "https://commons.wikimedia.org/wiki/File:Replica_IC.png",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Nixdorf Museum replica of first IC, not original 1958 object",
+    "bytes": 269248,
+    "sha256": "1e526b01fbd590372f55a64ae5529265e750d2fcd0f3db49ddbc72d3c0d7cde1"
+  },
+  {
+    "file": "assets/nist-16-dies.jpg",
+    "credit": "NIST, uploaded 2016",
+    "source": "https://www.nist.gov/image/waferjpg",
+    "license": "Unmarked NIST public information",
+    "license_url": "https://www.nist.gov/copyrights-disclaimers",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Three-inch wafer with 16 dies in this sample only",
+    "bytes": 42276,
+    "sha256": "da5fc2f1c353c728ad73fd59e4adfe9989489f577d18d104d364d6e2d8e1ae36"
+  },
+  {
+    "file": "assets/nist-inspection.jpg",
+    "credit": "NIST, uploaded 2016",
+    "source": "https://www.nist.gov/image/silverbarnes980jpg",
+    "license": "Unmarked NIST public information",
+    "license_url": "https://www.nist.gov/copyrights-disclaimers",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "193 nm research microscope; defect inspection, not direct TTV",
+    "bytes": 138176,
+    "sha256": "2935447cc096a91879ab1e76b268658b239633e1a88339cb47365e679ae48e4a"
+  },
+  {
+    "file": "assets/nist-ir-thickness.jpg",
+    "credit": "Q. Wang, U. Griesmann / NIST, 2007",
+    "source": "https://www.nist.gov/image/improvedinfraredinterferometerjpg",
+    "license": "Unmarked NIST public information",
+    "license_url": "https://www.nist.gov/copyrights-disclaimers",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Relative thickness map; no quantitative color scale",
+    "bytes": 231667,
+    "sha256": "d0914be018c2408e42b0dddcd22418a55813ceb3b75b89c101c5a3a8ecb50100"
+  },
+  {
+    "file": "assets/point-contact.jpg",
+    "credit": "Windell Oskay, 2012",
+    "source": "https://commons.wikimedia.org/wiki/File:The_First_Transistor_ever_made,_built_in_1947_-_Bell_Labs.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Photograph of a historical specimen in Bell Labs, not 1947 event",
+    "bytes": 340561,
+    "sha256": "061867c76d07ff502cff14d8c2b0beeaf4a7542cc663c1a03cb683e1de9aa6f3"
+  },
+  {
+    "file": "assets/real-boule.jpg",
+    "credit": "Sebastian Wallroth, 2009",
+    "source": "https://commons.wikimedia.org/wiki/File:Single-crystal_silicon_boule.jpg",
+    "license": "Public domain (author dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Museum silicon boule, no general dimension",
+    "bytes": 481749,
+    "sha256": "71f71481be26e471c5d8c930f2c61ea269a023eaf2f031c448bc6f9a073eb5b8"
+  },
+  {
+    "file": "assets/real-cz-crystal.jpg",
+    "credit": "Twisp, 2005",
+    "source": "https://commons.wikimedia.org/wiki/File:Silicon_crystal_4_inch_interferences_640x480.jpg",
+    "license": "Public domain (author dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "CZ-grown crystal, no inference of purity",
+    "bytes": 59750,
+    "sha256": "3ae1c432c38ad702f9e27b152ae8923902a1bf86af113e92182dd369fe835879"
+  },
+  {
+    "file": "assets/real-wafer.jpg",
+    "credit": "Inductiveload, 2010",
+    "source": "https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg",
+    "license": "Public domain (author dedication)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "Patterned wafer, not present-day generic geometry",
+    "bytes": 457365,
+    "sha256": "7977d487add6f5df4b15ab36ff64afaa6a2672d713c771cfc5fc313c07cca167"
+  },
+  {
+    "file": "assets/triode-cutaway.jpg",
+    "credit": "TubeTimeUS, 2019",
+    "source": "https://commons.wikimedia.org/wiki/File:12ax7_cutaway_view.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Local resized/re-encoded copy; no invented labels or retouch",
+    "meaning": "12AX7 cutaway example; not an ENIAC tube",
+    "bytes": 45330,
+    "sha256": "6a6d2e52b868988e86b373de5a957e68e44833b2669ff2b2a77ef81dab1b9174"
+  },
+  {
+    "file": "assets/ye-photonics-2025-fig4.png",
+    "credit": "Ye et al., Photonics 2025, Fig. 4",
+    "source": "https://www.mdpi.com/2304-6732/12/9/835",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modifications": "Original study figure retained as separate asset",
+    "meaning": "Actual research setup, not universal production system",
+    "bytes": 436052,
+    "sha256": "1d5517a4a1fbfc57e8ea1e1bc390c03f3b91d3184059b03d4ccfafed9e66c1f1"
+  }
+]
