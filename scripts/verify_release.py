@@ -1,4 +1,4 @@
-"""Verify pinned v0.2.0 ZIP and all member hashes; no network or extraction."""
+"""Verify pinned v0.3.0 ZIP and all member hashes; no network or extraction."""
 import hashlib,json,sys
 from pathlib import Path,PurePosixPath
 from zipfile import ZipFile

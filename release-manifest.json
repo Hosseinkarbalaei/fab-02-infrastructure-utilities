@@ -1,17 +1,14 @@
 {
-  "tag": "v0.2.0",
-  "edition": "public",
+  "release": "v0.3.0",
+  "offline_html_sha256": "76c334695a0754c2f5f275d4339e7d7318797124603a5d50f4175e7e84b2b6b8",
   "archives": {
     "Fab-Start-02-Public-Offline.zip": {
-      "bytes": 25454649,
-      "sha256": "884c613e22d796e927e7158e3f9e7927127a472725e827acfe287c1dc45c4d21",
-      "url": "https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/releases/download/v0.2.0/Fab-Start-02-Public-Offline.zip"
+      "bytes": 35190983,
+      "sha256": "60285cdf9a1e1c13d6a03843702a35ac470916a1f4d8c69c050f2a8cb961ba7f"
     },
     "Fab-Start-02-Public-Source.zip": {
-      "bytes": 50498778,
-      "sha256": "d4cc444149ef0db54c59485dd0b6cf234cb5aa33c617a9914d1ca8e10d8e8821",
-      "url": "https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/releases/download/v0.2.0/Fab-Start-02-Public-Source.zip"
+      "bytes": 51253574,
+      "sha256": "b414df1bd5f9fb512109b1e5244013f920091e74adc92bf942d695b7bb32c2c2"
     }
-  },
-  "offline_html_sha256": "3b578a418076649289c6e3147cd9ddf589f97d4cd173c47f316e4617bfe63245"
+  }
 }

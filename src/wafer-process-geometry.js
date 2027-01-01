@@ -12,7 +12,7 @@ export const WAFER_PHASES=[
  {title:'بازرسی و پذیرش ویفر',en:'INSPECTION & METROLOGY',copy:'پویش سطح و اندازه‌گیری هندسه، کمیت‌هایی مانند ضخامت، تختی و ذرات را مشخص می‌کند. پذیرش بر مبنای مشخصه کاربرد و تکرارپذیری آزمون است.',take:'سطح آمادهٔ ساخت فقط پس از پذیرش تعریف می‌شود.'}
 ];
 const M=(color,p={})=>new THREE.MeshStandardMaterial({color,roughness:.42,metalness:.23,...p});
-export function makeWaferProcess(g,k){
+export function makeWaferProcess(g,k,{roundDamage=false,smoothSlicing=false}={}){
  const si=M(0x91aab7,{metalness:.55,roughness:.25}),mirror=M(0x9dc6cd,{metalness:.7,roughness:.13}),steel=M(0x557b8d,{metalness:.65}),dark=M(0x294f60,{metalness:.45}),gold=M(0xc5984a,{metalness:.6}),pad=M(0x5c9f93,{roughness:.80,metalness:.05}),scratch=M(0xc98164),water=M(0x4aaecb,{transparent:true,opacity:.6,depthWrite:false}),glass=M(0xc0dde3,{transparent:true,opacity:.34,depthWrite:false,side:THREE.DoubleSide});
  let animated=[],labels=[];const add=(geo,m,x=0,y=0,z=0,parent=g)=>{let o=new THREE.Mesh(geo,m);o.position.set(x,y,z);parent.add(o);o.castShadow=true;o.receiveShadow=true;return o};
  const box=(w,h,d,m,x,y,z,parent)=>add(new THREE.BoxGeometry(w,h,d),m,x,y,z,parent);
@@ -38,7 +38,7 @@ export function makeWaferProcess(g,k){
   slice.position.y=2.32;slice.visible=false;
   for(let z of [-1.53,1.53]){const roll=cyl(.34,4.4,steel,0,1.34,z);roll.rotation.z=Math.PI/2;for(let i=-7;i<=7;i++){let q=tor(.342,.012,gold,i*.27,1.34,z);q.rotation.set(0,Math.PI/2,0);}}
   for(let i=-7;i<=7;i++){let x=i*.27;rod(V(x,1.68,-1.53),V(x,1.68,1.53),.013,gold);rod(V(x,1.0,-1.53),V(x,1.0,1.53),.013,gold)}
-  animated.push(t=>{ing.position.y=3.1-1.12*Math.min(1,t/.8);ing.visible=t<.72;slice.visible=t>=.72;slice.position.y=ing.position.y;slice.children.forEach(w=>w.position.x=w.userData.orig*(1+.30*Math.max(0,(t-.72)/.28)));});
+  animated.push(t=>{ing.position.y=3.1-1.12*Math.min(1,t/.8);let transition=smoothSlicing?.55:.72;ing.visible=t<transition;slice.visible=t>=transition;slice.position.y=ing.position.y;let separation=Math.max(0,(t-transition)/(1-transition));slice.children.forEach(w=>{w.position.x=w.userData.orig*(1+.30*separation);if(smoothSlicing)w.scale.y=1.9-.9*separation;});});
   label('ورود شمش به شبکه','FEED',V(.8,2.6,0),'left');label('سیم و غلتک‌ها','WIRE WEB',V(.8,1.67,1.0),'right');
  }else if(k===2){
   const ch=group();cyl(1.38,.24,dark,0,.42,0,ch);wafer(1.88,.17,si,0,.65,0,ch);tor(1.86,.03,mirror,0,.72,0,ch);box(.34,.045,.10,gold,-.38,.75,1.77,ch);
@@ -52,8 +52,8 @@ export function makeWaferProcess(g,k){
   animated.push(t=>{top.position.y=-.54*Math.min(1,t*2);top.rotation.y=t*2.5;bottom.rotation.y=-t*3;carrier.rotation.y=t*3.5});
   label('صفحات ساینده','LAPPING PLATES',V(-1.32,1.55,.55),'left');label('حامل و ویفر','CARRIER + WAFER',V(1.0,.93,.52),'right');
  }else if(k===4){
-  const slab=box(3.9,.55,2.65,si,0,.65,0),damage=box(3.9,.15,2.65,scratch,0,1.0,0),scr=group();
-  for(let j=0;j<20;j++){let x=-1.75+(j%5)*.85,z=-1.0+Math.floor(j/5)*.65;rod(V(x,1.05,z),V(x+.12,.87,z+.15),.035,scratch,scr)}
+  const slab=roundDamage?wafer(1.72,.55,si,0,.65,0):box(3.9,.55,2.65,si,0,.65,0),damage=roundDamage?wafer(1.72,.15,scratch,0,1.0,0):box(3.9,.15,2.65,scratch,0,1.0,0),scr=group();
+  for(let j=0;j<20;j++){let x=-1.75+(j%5)*.85,z=-1.0+Math.floor(j/5)*.65;if(roundDamage&&x*x+z*z>1.55*1.55)continue;rod(V(x,1.05,z),V(x+.12,.87,z+.15),.035,scratch,scr)}
   const bath=box(4.4,.65,3.15,glass,0,1.12,0),particles=[];for(let j=0;j<24;j++)particles.push(add(new THREE.SphereGeometry(.035,8,8),water,-1.8+(j%8)*.5,1.25,-1.1+Math.floor(j/8)*1.0))
   animated.push(t=>{damage.scale.y=Math.max(.001,1-t);damage.position.y=1.0-.075*t;scr.visible=t<.98;scr.scale.y=Math.max(.01,1-t);particles.forEach((o,j)=>o.position.y=1.05+.90*((t*1.5+j*.13)%1));bath.material.opacity=.21;});
   label('لایه آسیب‌دیده','DAMAGED LAYER',V(.1,.99,.85),'left');label('سطح سیلیکون','SILICON',V(-1.35,.67,1.0),'right');

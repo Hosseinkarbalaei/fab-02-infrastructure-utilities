@@ -68,3 +68,18 @@ export const refs={
  asmllight:s('Light and lasers; ArF and EUV wavelengths','https://www.asml.com/en/technology/lithography-principles/light-and-lasers','ASML','مرجع فناوری'),
  tunneling:s('Quantum tunnelling in the physics of energy','https://ocw.mit.edu/courses/8-21-the-physics-of-energy-fall-2009/6c1dc6dc699160b8d0753d7b72fecbfc_MIT8_21s09_lec14.pdf#page=29','MIT 8.21','درس دانشگاهی'),
 };
+
+Object.assign(refs,{
+ fzphoto:s('Silicon crystal during float-zone growth · original photograph','https://commons.wikimedia.org/wiki/File:Si-crystal_floatingzone_growing.jpg','Matthias Renner / Marathoni62 · 2004 · CC BY-SA 3.0','عکس واقعی؛ نسخه JPEG تغییر اندازه یافته'),
+ fzapparatus:s('FZ-35 crystal growth and molten zone','https://www.csp.fraunhofer.de/en/areas-of-research/crystallization/Crystallization-Float-Zone-Material.html','Fraunhofer CSP','مرجع واقعی دستگاه و فرایند'),
+ waferflow:s('Silicon wafer manufacturing process','https://www.sumcosi.com/english/products/process/','SUMCO','فرایند و تصاویر رسمی تولید'),
+ cmpapparatus:s('IPEC-472 CMP instrument','https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-ipec-472-chemical-mechanical-polisher-cmp','NIST NanoFab','دستگاه واقعی؛ نمونه خاص'),
+ metrologyapparatus:s('Infrared interferometer for wafer thickness','https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=822291#page=2','NIST','مقاله اولیه متروژی'),
+ sheetapparatus:s('Four Dimensions 280DI sheet-resistance mapping system','https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-four-dimensions-280di-sheet-resistance-mapping-system','NIST NanoFab','سامانه واقعی نقشه مقاومت ورقه‌ای')
+});
+Object.assign(refs,{
+ xrdorientation:s('FSAS III · X-ray crystal orientation and cut verification','https://rigaku.com/products/semiconductor-metrology/near-fab/fsas-iii','Rigaku','مرجع رسمی تجهیز، نه هندسه مدل'),
+ czlabscale:s('CGS-Lab · laboratory crystal growing system','https://www.pvatepla-cgs.com/fileadmin/user_upload/CGS/Mediathek/cgslab-CGS-datasheet-2021.pdf#page=2','PVA Crystal Growing Systems','مقیاس واقعی نمونه آزمایشگاهی فقط برای مقایسه'),
+ fzlabscale:s('FZ-14M · contactless laboratory material evaluation','https://www.pvatepla.com/products-technologies/crystal-growth/float-zone/fz-14m/','PVA TePla','نمونه واقعی دستگاه کوچک آزمایشگاهی'),
+ opticalinspection:s('Fundamental Limits of Optical Patterned Defect Metrology','https://www.nist.gov/publications/fundamental-limits-optical-patterned-defect-metrology','NIST · 2011','مطالعه اولیه؛ بازرسی الگو، نه آزمون الکتریکی')
+});
