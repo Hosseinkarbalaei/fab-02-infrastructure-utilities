@@ -1,0 +1,12 @@
+{
+ "sourceTitle":"Rapid Full-Field Surface Topography Measurement of Large-Scale Wafers Using Interferometric Imaging",
+ "source":"Ye et al., Photonics 2025, 12(9), 835; DOI 10.3390/photonics12090835",
+ "url":"https://www.mdpi.com/2304-6732/12/9/835",
+ "status":"Published peer-reviewed experimental example, not manufacturing spec or certified 300 mm production tool",
+ "method":"Optical full-field thin-film interference, approximately 100 mm FOV, calibrated against Tropel Flatmaster MSP 150, 10 repeats each on two single-side polished silicon wafers (2 inch and 4 inch). Values/metrics below are reported by paper (Tables 1 and 2), no raw geometry or repeat dataset inferred.",
+ "samples":[
+  {"diameter":"2 inch","proposed_um":{"bow":-3.812,"warp":6.394,"ttv":5.453,"sori":6.360},"reference_um":{"bow":-3.883,"warp":6.436,"ttv":5.497,"sori":6.399},"absolute_error_um":{"bow":0.071,"warp":0.042,"ttv":0.044,"sori":0.039},"relative_error_pct":{"bow":1.83,"warp":0.66,"ttv":0.80,"sori":0.61},"turnaround_estimate":"proposed <1 min, reference >10 min (measurement cycle for this experiment)"},
+  {"diameter":"4 inch","proposed_um":{"bow":-10.350,"warp":14.570,"ttv":8.816,"sori":14.652},"reference_um":{"bow":-10.256,"warp":14.818,"ttv":9.003,"sori":14.810},"absolute_error_um":{"bow":0.094,"warp":0.248,"ttv":0.187,"sori":0.158},"relative_error_pct":{"bow":0.92,"warp":1.67,"ttv":2.07,"sori":1.07},"turnaround_estimate":"proposed <2 min, reference >15 min (measurement cycle for this experiment)"}
+ ],
+ "notes":"Signed BOW is meaningful; show absolute errors or signed values in appropriate original chart. Proposed setup calibrated on reference; these are agreement deviations for two study samples, not independent accuracy claim, production acceptance tolerance, universal performance, or current state of 300mm wafers. Source method focuses on polished surface; simply present paper's reported metrics rather than interpreting it as proof of true thickness maps absent backsurface data. Do not copy article screenshots."
+}

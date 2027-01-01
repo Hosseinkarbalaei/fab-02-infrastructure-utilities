@@ -1,0 +1,31 @@
+{
+  "assets": [
+    "metrology.jpg",
+    "kilby-replica.jpg",
+    "wafer-finish-film-poster.jpg",
+    "nist-inspection.jpg",
+    "triode-cutaway.jpg",
+    "cover.jpg",
+    "real-wafer.jpg",
+    "wafer-finish-film.webm",
+    "ye-photonics-2025-fig4.png",
+    "nist-ir-thickness.jpg",
+    "cz-growth-poster.jpg",
+    "metrology-motion.webm",
+    "growth.jpg",
+    "cz-growth-motion.webm",
+    "real-cz-crystal.jpg",
+    "real-boule.jpg",
+    "point-contact.jpg",
+    "atlas-bism-ornament.jpg",
+    "nist-16-dies.jpg",
+    "eniac-1946.jpg",
+    "metrology-poster.jpg",
+    "bare-silicon-wafers.jpg"
+  ],
+  "font_licenses": [
+    "OFL-Vazirmatn.txt",
+    "OFL-BarlowCondensed.txt",
+    "NOTICE-Noto.txt"
+  ]
+}
