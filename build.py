@@ -5,11 +5,11 @@ a=r/'assets'
 def b64(p):return base64.b64encode(p.read_bytes()).decode()
 data={}
 order=json.loads((r/'docs/build-asset-order.json').read_text())
-expected={p.name for p in a.glob('*') if p.suffix in ['.jpg','.jpeg','.png','.svg','.webm']}
+expected={p.name for p in a.glob('*') if p.suffix in ['.jpg','.jpeg','.png','.svg','.webm','.mp4']}
 assert expected==set(order['assets']), 'Asset manifest drift: update build-asset-order.json intentionally'
 for p in (a/n for n in order['assets']):
- if p.suffix in ['.jpg','.jpeg','.png','.svg','.webm']:
-  mime={'.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.webm':'video/webm'}[p.suffix]
+ if p.suffix in ['.jpg','.jpeg','.png','.svg','.webm','.mp4']:
+  mime={'.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.webm':'video/webm','.mp4':'video/mp4'}[p.suffix]
   data[p.stem]=f'data:{mime};base64,{b64(p)}'
 import json
 (r/'src/embedded.js').write_text('export const assets='+json.dumps(data,ensure_ascii=False)+';\n')

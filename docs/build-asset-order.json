@@ -2,12 +2,10 @@
   "assets": [
     "metrology.jpg",
     "kilby-replica.jpg",
-    "wafer-finish-film-poster.jpg",
     "nist-inspection.jpg",
     "triode-cutaway.jpg",
     "cover.jpg",
     "real-wafer.jpg",
-    "wafer-finish-film.webm",
     "ye-photonics-2025-fig4.png",
     "nist-ir-thickness.jpg",
     "cz-growth-poster.jpg",
@@ -21,7 +19,15 @@
     "nist-16-dies.jpg",
     "eniac-1946.jpg",
     "metrology-poster.jpg",
-    "bare-silicon-wafers.jpg"
+    "bare-silicon-wafers.jpg",
+    "cz-growth-motion-compat.mp4",
+    "fz-growth-motion-compat.mp4",
+    "fz-growth-motion.webm",
+    "fz-growth-poster.jpg",
+    "metrology-motion-compat.mp4",
+    "wafer-3d-motion-compat.mp4",
+    "wafer-3d-motion.webm",
+    "wafer-3d-poster.jpg"
   ],
   "font_licenses": [
     "OFL-Vazirmatn.txt",

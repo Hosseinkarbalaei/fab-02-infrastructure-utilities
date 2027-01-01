@@ -1,6 +1,5 @@
-# v0.1.0 public edition
-- Preserve accepted 58-route scientific narrative, 21 ordinary 3D models, six virtual-lab stages and 9 live parameter sweeps.
-- Three original silent films (102 seconds total), separate landscape speaker PDF.
-- Remove classroom identity, recordings/transcripts, institutional logo and borrowed calligraphy vector; replace with independent author attribution and ordinary OFL text.
-- Retain individually rights-verified documentary media and original artwork. MIT applies only to original software, not the narrative or third-party assets.
-- No alteration of the private accepted presentation. Public source is derived independently.
+# v0.2.0 process and playback update
+- 58 preserved slides; 67 references, 21 interactive 3D models, 6 virtual laboratory stages and 9 model sweeps.
+- Four local original silent films total 190 seconds, each in H.264 MP4 and VP9 WebM. Manual play, chapter selection, speed, automatic fallback and independent MP4 download.
+- Upgraded original CZ cutaway with seven phases, new source-grounded FZ eight-stage cutaway and film, and eight-stage fully 3D wafer production model and film; fuller main-slide explanations.
+- Original v0.1.0 remains immutable; private academy edition excluded from public snapshot. MIT original software only; documentary rights separate.

@@ -1,6 +1,4 @@
-# Public edition verification
-- Exact public HTML SHA-256: cf3f5fcd0e81126afddf21f22c1a8c5b1276aa57c8ad8bb465d4e8a718b13791.
-- Offline browser entry: 69/69 checks passed, all 58 routes, all three actual films decoded/played, Space navigation/pause, virtual laboratory WebGL and teardown. No JS errors, warnings or external requests. See tests/public-entry.json.
-- Scientific numerical checks: 16 JavaScript model tests, 1,030 independent NumPy checks, 66 added independent Decimal checks, 8 C++ checks.
-- Public speaker PDF: 17 landscape pages, 49,026 selectable characters, 254 links, no out-of-page text; private classroom identifiers removed.
-- Private accepted baseline was checked separately for the prior fullscreen/pointer regression at normal and 4× CPU; not reproduced, so no change to its canonical edition. Public release changes are limited to privacy and rights.
+# v0.2.0 public exact acceptance
+Public HTML SHA-256 3b578a418076649289c6e3147cd9ddf589f97d4cd173c47f316e4617bfe63245.
+Actual frozen public offline Chromium: 123/123 passed. All 58 routes, single active video and selector, actual H.264 and VP9 elapsed playback, chapter seek, replay, Space pause, native fullscreen/exit, simulated VP9 error switching to MP4 with resumed playback, actual MP4 downloaded bytes identical, no stale control on exit, both codec capability flags denied separately in 4:3. All four changed projector slide routes had zero internal scroll and text overflow. No JS errors, warnings or network requests. See tests/correction-final.json.
+Four original clips in both codecs fully FFmpeg-decoded: 36 + 64 + 64 + 26 =190s, 1280×720, 24fps silent. Numerical kernels: 16 JS; independent 1030+66 Python; 8 C++ checks pass. Original measured data unchanged. Private and public versions remain distinct; user's original Windows issue could not be reproduced from frozen v1 in Chromium; updated alternative is tested, not a universal guarantee.

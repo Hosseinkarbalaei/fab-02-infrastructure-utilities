@@ -8,7 +8,7 @@ from PIL import Image,ImageDraw,ImageFont
 import math,subprocess,numpy as np
 ROOT=Path(__file__).resolve().parents[1]; A=ROOT/'assets'
 W,H,FPS=1280,720,24
-DURS=[5.0,6.5,5.0,6.0,5.0,6.0,6.5]
+DURS=[7,8,7,8,7,8,7,8]
 TOTAL=sum(DURS)
 C={'ink':'#153b43','muted':'#4a6871','paper':'#fcfaf2','line':'#c6d9d3',
 'teal':'#167d76','teall':'#66b7a9','teald':'#19525a','mint':'#dceee5','blue':'#377da5',
@@ -51,6 +51,7 @@ STAGES=[
  ('لپینگ یا سنگ‌زنی','LAPPING / GRINDING','دو سطح تخت‌تر و موازی‌تر می‌شوند','سایش کنترل‌شده ماده؛ آسیب باقیمانده ممکن است','نمونه حامل و دو صفحه، بدون پارامتر'),
  ('پاک‌سازی و زدایش آسیب','CLEANING & ETCH','آسیب زیرسطحیِ باقی‌مانده حذف می‌شود','جداسازی آلودگی و سطح آسیب‌دیده','طرح کیفی؛ بدون دستور مواد شیمیایی'),
  ('پرداخت نهایی','CHEMICAL-MECHANICAL POLISH','پرداخت شیمیایی–مکانیکی سطح را هموار می‌کند','بازتاب آینه‌ای، اما پذیرش نیازمند آزمون','یک‌طرفه یا دوطرفه، وابسته به محصول'),
+ ('شست‌وشو و خشک‌کردن نهایی','FINAL CLEAN & DRY','باقی‌مانده پرداخت و ذرات از سطح جدا می‌شوند','سطح تمیز و خشک، آماده آزمون نهایی','نمای مفهومی؛ نه دستور شیمی یا پارامتر دستگاه'),
  ('بازرسی و پذیرش ویفر','INSPECTION & METROLOGY','ضخامت، تختی و پاکی کمیت‌های جدا هستند','رد یا پذیرش فقط براساس مشخصه قرارداد','نقشه و مقطع آموزشی؛ داده اندازه‌گیری نیست')
 ]
 def back(i,p,t):
@@ -79,8 +80,8 @@ def back(i,p,t):
  for item in wrap(STAGES[i][4],264,18):txt(d,(1214,y),item,18,C['teald'],'ra');y+=26
  # progress principle; chapter position rather than fake process time.
  for n in range(len(DURS)):
-  x=37+n*173;rr(d,(x,655,x+161,665),5,C['teal'] if n<i else '#cfddd4')
-  if n==i:rr(d,(x,655,x+161*p,665),5,C['gold'])
+  x=37+n*151;rr(d,(x,655,x+139,665),5,C['teal'] if n<i else '#cfddd4')
+  if n==i:rr(d,(x,655,x+139*p,665),5,C['gold'])
  txt(d,(1240,682),'FAB ATLAS 02  •  WAFER ENGINEERING  •  ORIGINAL CONCEPT FILM',17,C['muted'],'rs',False)
  txt(d,(38,682),f'{t:04.1f} / {TOTAL:.0f}s',23,C['teal'],'ls',False)
  return im,d
@@ -194,6 +195,24 @@ def frame(i,p,t):
   if p>.56:
    for k in range(5):line(d,(612+k*17,360),(663+k*18,299),'#e7c37f',3)
   label(d,544,167,'صفحه پرداخت');label(d,461,584,'سطح هموار و بازتاب آینه‌ای')
+ elif i==6:
+  # Final clean/rinse/dry: same polished wafer, explicit particle/residue removal
+  disk(d,458,406,275,111,24,'#a6cbc5',True,True)
+  rr(d,(412,165,502,229),9,'#6e9ca7',C['teald'])
+  for n in range(9):
+   x=420+n*9; line(d,(x,229),(300+n*40,350),'#377da5',3)
+  for n in range(29):
+   angle=n*2.4;rad=175*math.sqrt((n+.5)/29);xx=458+rad*math.cos(angle);yy=406+.34*rad*math.sin(angle)
+   if n/29>u:ell(d,(xx-4,yy-4,xx+4,yy+4),C['coral'],C['gold2'],1)
+  for n in range(8):
+   q=(p*1.9+n*.13)%1;xx=458+(34+230*q)*math.cos(n*math.tau/8);yy=406+(14+85*q)*math.sin(n*math.tau/8)
+   if p<.7:ell(d,(xx-5,yy-3,xx+5,yy+3),'#66b7d1')
+  if p>.65:
+   for k in range(4):
+    y=313+23*k;arrow(d,(731,y),(835,y),C['teal'])
+   for k in range(5):line(d,(340+k*20,418),(375+k*23,372),'#f6fff1',4)
+  label(d,458,180,'شست‌وشوی نهایی')
+  label(d,455,558,'جداسازی باقی‌مانده‌ها و خشک‌کردن')
  else:
   # inspection: wafer scan and independent cross section; no actual measured data.
   disk(d,307,378,195,81,18,'#a6cbc5',True,True)
