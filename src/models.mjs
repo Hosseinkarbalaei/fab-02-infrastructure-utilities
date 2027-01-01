@@ -29,3 +29,5 @@ export function layerProjection(hkl,t=1,size=1){let n=planeNormal(hkl),u=unit(Ma
 export const rayleighCD=(lambdaNm,na,k1)=>[lambdaNm,na,k1].every(Number.isFinite)&&lambdaNm>0&&na>0&&k1>0?k1*lambdaNm/na:NaN;
 // Ideal resistor in classical Johnson-Nyquist regime, one-sided bandwidth in Hz.
 export const johnsonNoise=(T_K,R_Ohm,BW_Hz)=>[T_K,R_Ohm,BW_Hz].every(Number.isFinite)&&T_K>=0&&R_Ohm>=0&&BW_Hz>=0?Math.sqrt(4*1.380649e-23*T_K*R_Ohm*BW_Hz):NaN;
+// Synthetic normalized concentration field for visual section scanning; deliberately no fitted physical/material parameters.
+export function concentrationField(z,r,mode){z=clamp(z,0,1);r=clamp(r,0,1);return mode===0?.70+.60*z:mode===1?.85+.30*r:.65+.50*z+.25*r}

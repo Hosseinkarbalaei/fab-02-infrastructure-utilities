@@ -130,5 +130,16 @@
     "meaning": "Actual research setup, not universal production system",
     "bytes": 436052,
     "sha256": "1d5517a4a1fbfc57e8ea1e1bc390c03f3b91d3184059b03d4ccfafed9e66c1f1"
+  },
+  {
+    "file": "assets/fz-real-growth.jpg",
+    "credit": "Matthias Renner / Marathoni62, 2004",
+    "source": "https://commons.wikimedia.org/wiki/File:Si-crystal_floatingzone_growing.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modifications": "Resized/re-encoded JPEG; no content alteration",
+    "meaning": "Actual molten-zone example during growth of silicon crystal; not modern machine dimensions",
+    "bytes": 124660,
+    "sha256": "3769cc8f7be952c9e3d2753ce1ab5ec317f6f32ed04362ab40d85509e12498c0"
   }
 ]

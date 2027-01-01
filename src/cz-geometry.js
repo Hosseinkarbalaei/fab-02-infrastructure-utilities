@@ -11,7 +11,7 @@ export const CZ_PHASES=[
  'جداسازی و سردشدن؛ آماده‌سازی شمش برای ارزیابی'
 ];
 const M=(color,p={})=>new THREE.MeshStandardMaterial({color,roughness:.42,metalness:.17,side:THREE.DoubleSide,...p});
-export function createCZGeometry(g){
+export function createCZGeometry(g,{crystalRadiusScale=1}={}){
  const steel=M(0x7996a5,{metalness:.66}),heater=M(0x9c4c33,{emissive:0xd85117,emissiveIntensity:.24,roughness:.55}),graphite=M(0x3c4750,{metalness:.17}),quartz=M(0xe5e3d6,{metalness:.01,roughness:.38}),liquid=M(0xf5ac4b,{emissive:0xdf6a20,emissiveIntensity:.40}),crystal=M(0x91a8b9,{metalness:.43,roughness:.22}),seed=M(0xc1d3d6),gold=M(0xe1a24c),poly=M(0x8a929b,{roughness:.8});
  const add=(geo,m,x=0,y=0,z=0)=>{const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;g.add(o);return o};
  const lathe=(pts,m,cut=false)=>add(new THREE.LatheGeometry(pts.map(([r,y])=>new THREE.Vector2(r,y)),80,cut?1.5:0,cut?4.25:Math.PI*2),m);
@@ -32,7 +32,7 @@ export function createCZGeometry(g){
  function setProgress(q){q=Math.max(0,Math.min(6,q));const i=Math.floor(q),j=Math.min(6,i+1),u=q-i,[body,tip,len,base]=state[i].map((x,n)=>x+(state[j][n]-x)*u);
   flakes.forEach((f,n)=>{f.visible=q<.95&&n/37>q;f.scale.setScalar(Math.max(.01,1-q));});
   ing.visible=q>.82;sd.visible=q>.75;
-  if(ing.visible){const len2=Math.max(.05,len),y=base;remake(ing,[[0,y],[q>=5?Math.max(.03,tip):body*.86,y],[body,y+Math.min(.37,len2*.28)],[body,y+len2*.64],[.14,y+len2*.91],[.12,y+len2],[0,y+len2]]);}
+  if(ing.visible){const len2=Math.max(.05,len),y=base,br=body*Math.max(.3,Math.min(1,crystalRadiusScale));remake(ing,[[0,y],[q>=5?Math.max(.03,tip):br*.86,y],[br,y+Math.min(.37,len2*.28)],[br,y+len2*.64],[.14,y+len2*.91],[.12,y+len2],[0,y+len2]]);}
   const top=base+len+.16;sd.position.y=top+.05;chuck.position.y=top+.30;shaft.position.y=(top+.43+4.98)/2;shaft.scale.y=Math.max(.03,4.98-top-.43);melt.position.y=-.05*Math.min(1,q/5);
  }
  setProgress(0);return{setProgress};
