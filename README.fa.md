@@ -1,4 +1,11 @@
 # فب استارت ۰۲ | از ریزساخت تا مهندسی ویفر
+
+![پوستر مفهومی اختصاصی پروژه](docs/media/project-poster.svg)
+
+*پوستر مفهومی اصیل؛ تصویر واقعی شبیه‌سازی در بخش پیش‌نمایش‌هاست.*
+
+[![Scientific checks](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/actions/workflows/ci.yml)
+
 [English](README.md) · پروژهٔ آموزشی مستقل Hosseinkarbalaei
 
 [**دانلود ارائهٔ آفلاین کامل**](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/releases/download/v0.1.0/Fab-Start-02-Public-Offline.zip) · [دانلود سورس کامل قابل ویرایش](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/releases/download/v0.1.0/Fab-Start-02-Public-Source.zip)

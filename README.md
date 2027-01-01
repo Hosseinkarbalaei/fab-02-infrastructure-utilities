@@ -1,4 +1,11 @@
 # Fab Start 02 · From Microfabrication to Wafer Engineering
+
+![Original conceptual project cover](docs/media/project-poster.svg)
+
+*Original conceptual cover; actual application screenshots appear below.*
+
+[![Scientific checks](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/actions/workflows/ci.yml)
+
 [فارسی](README.fa.md) · Independent educational project by **Hosseinkarbalaei**.
 
 [**Download the complete offline presentation**](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/releases/download/v0.1.0/Fab-Start-02-Public-Offline.zip) · [Editable full source ZIP](https://github.com/Hosseinkarbalaei/fab-02-infrastructure-utilities/releases/download/v0.1.0/Fab-Start-02-Public-Source.zip)
