@@ -65,3 +65,5 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px so
 .motion-control input{direction:ltr}
 
 .public-bism{position:relative;z-index:2;font-family:Atlas,sans-serif;font-size:78px;font-weight:820;color:#825e32;text-align:center;padding:1rem 2rem;text-shadow:0 4px 16px #eedac0;direction:rtl}.cover .univ bdi{font-weight:750}
+
+.motion-control select,.motion-note select,.motion-note button{font:650 15px Atlas,sans-serif;border:1px solid #95b5b7;border-radius:7px;background:#fff;color:#244d58;padding:3px 8px;min-height:30px}.motion-control [data-film-chapter]{max-width:190px;min-width:110px}.motion-control [data-film-speed]{direction:ltr;max-width:68px}.motion-note{display:flex;justify-content:center;align-items:center;gap:9px;flex-wrap:wrap}.motion-note span{min-width:0;flex:1;text-align:right}.motion-note select,.motion-note button{min-height:27px;font-size:13px}.motion-control input{min-width:90px}.motion-control button{white-space:nowrap}#screen.film-focus .motion-control{min-height:38px}#screen.film-focus .motion-note{min-height:27px;padding:0 12px}

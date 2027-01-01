@@ -18,7 +18,7 @@ def pack(name,files):
   assert z.testzip() is None
   for n,e in entries.items(): assert sha(z.read(n))==e['sha256']
  print(name,out.stat().st_size,sha(out.read_bytes()),len(entries)+1)
-ready=['index.html','Fab-Start-02-Speaker-Script.pdf','README.md','README.fa.md','LICENSE','LICENSE-SCOPE.md','docs/ASSET-LICENSES.md','docs/RELEASE-NOTES.md','assets/documentary/manifest.json','docs/media/mission.jpg','docs/media/miller.jpg']
+ready=['index.html','Fab-Start-02-Speaker-Script.pdf','README.md','README.fa.md','LICENSE','LICENSE-SCOPE.md','docs/ASSET-LICENSES.md','docs/RELEASE-NOTES.md','assets/documentary/manifest.json','docs/media/mission.jpg','docs/media/miller.jpg','docs/media/project-poster.svg','docs/media/fz-normal-1366.jpg','docs/media/waferfinish-normal-1366.jpg','docs/QA.md','docs/ARCHITECTURE.md','docs/CORRECTION-NOTES.md','docs/MEDIA-SHA256SUMS.txt']
 files=[p for p in r.rglob('*') if p.is_file() and not any(x in deny for x in p.relative_to(r).parts)]
 pack('Fab-Start-02-Public-Offline.zip',[r/x for x in ready])
 pack('Fab-Start-02-Public-Source.zip',files)
